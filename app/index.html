@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Open Register</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true"></div>
+        <div class="brand__text">
+          <h1>Open Register</h1>
+          <p class="muted">Local catalogue of projects outside StudioTeknabu & Learning.</p>
+        </div>
+      </div>
+
+      <div class="meta">
+        <div class="meta__pill" id="metaUpdated">Updated: —</div>
+        <div class="meta__pill" id="metaCount">0 projects</div>
+        <button class="btn btn--primary" id="addBtn" type="button">+ Add</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filters">
+      <div class="controls__row">
+        <label class="field">
+          <span class="field__label">Search</span>
+          <input id="searchInput" type="search" placeholder="Title, summary, notes…" autocomplete="off" />
+        </label>
+
+        <label class="field">
+          <span class="field__label">Status</span>
+          <select id="statusFilter">
+            <option value="all">All</option>
+            <option value="active">Active</option>
+            <option value="paused">Paused</option>
+            <option value="archived">Archived</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">Stage</span>
+          <select id="stageFilter">
+            <option value="all">All</option>
+            <option value="analysis">Analysis</option>
+            <option value="planning">Planning</option>
+            <option value="design">Design</option>
+            <option value="implementation">Implementation</option>
+            <option value="testing">Testing</option>
+            <option value="complete">Complete</option>
+          </select>
+        </label>
+
+        <div class="controls__actions">
+          <button class="btn btn--ghost" id="clearBtn" type="button">Clear</button>
+          <button class="btn" id="reloadBtn" type="button" title="Reload">Reload</button>
+        </div>
+      </div>
+
+      <div class="hint">
+        <p class="hint__text">
+          Register only: browse → open. Add/edit/delete updates <code>open-register.json</code>.
+        </p>
+      </div>
+    </section>
+
+    <section class="tablewrap" aria-label="Projects table">
+      <table class="table" id="projectsTable">
+        <thead>
+          <tr>
+            <th class="th-sort" data-sort="title">
+              Name <span class="sort-ind" id="sortInd-title">↕</span>
+            </th>
+            <th>Summary</th>
+            <th class="th-sort th-narrow" data-sort="status">
+              Status <span class="sort-ind" id="sortInd-status">↕</span>
+            </th>
+            <th class="th-sort th-narrow" data-sort="stage">
+              Stage <span class="sort-ind" id="sortInd-stage">↕</span>
+            </th>
+            <th class="th-narrow">Open</th>
+            <th class="th-narrow">Edit</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody">
+          <!-- rows injected -->
+        </tbody>
+      </table>
+
+      <section class="empty" id="emptyState" hidden>
+        <h2>No projects found</h2>
+        <p class="muted">Adjust filters or add items.</p>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close="true"></div>
+
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__head">
+        <div>
+          <h2 id="modalTitle">Add Project</h2>
+          <p class="muted" id="modalSub">Creates a new entry in the register.</p>
+        </div>
+        <button class="iconbtn" id="modalClose" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <form id="projectForm" class="form">
+        <div class="form__row form__row--2">
+          <label class="field">
+            <span class="field__label">Title *</span>
+            <input id="fTitle" type="text" required maxlength="120" />
+          </label>
+          <label class="field">
+            <span class="field__label">Status</span>
+            <select id="fStatus">
+              <option value="active">Active</option>
+              <option value="paused">Paused</option>
+              <option value="archived">Archived</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field__label">Summary</span>
+          <textarea id="fSummary" rows="2" maxlength="280" placeholder="One line is ideal."></textarea>
+        </label>
+
+        <div class="form__row form__row--2">
+          <label class="field">
+            <span class="field__label">Stage</span>
+            <select id="fStage">
+              <option value="analysis">Analysis</option>
+              <option value="planning">Planning</option>
+              <option value="design">Design</option>
+              <option value="implementation">Implementation</option>
+              <option value="testing">Testing</option>
+              <option value="complete">Complete</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field__label">Home (URL or file://)</span>
+            <input id="fHome" type="text" maxlength="500" placeholder="https://… or file:///D:/…" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field__label">Notes</span>
+          <textarea id="fNotes" rows="3" maxlength="800" placeholder="Optional. Keep it short."></textarea>
+        </label>
+
+        <div class="form__meta">
+          <div class="muted">
+            <span class="mono">ID</span>: <span class="mono" id="fIdPreview">auto</span>
+          </div>
+          <div class="muted" id="formError" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="form__actions">
+          <button class="btn btn--ghost" id="cancelBtn" type="button">Cancel</button>
+          <button class="btn btn--danger" id="deleteBtn" type="button" hidden>Delete</button>
+          <button class="btn btn--primary" id="saveBtn" type="submit">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

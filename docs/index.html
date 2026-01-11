@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Open Register — a local project catalogue</title>
+  <meta name="description" content="Open Register is a small, local-only dashboard for tracking projects outside your main work system. Simple table view. Add/edit/delete. No accounts. No cloud." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Open Register</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#screens">Screens</a>
+        <a href="#download">Get it</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Local-only • lightweight • zero friction</p>
+          <h1>A simple register for “everything else”.</h1>
+          <p class="lede">
+            Open Register is a small local dashboard that helps you catalogue projects that don’t belong in your main system —
+            side quests, personal builds, experiments, blogs, and long-running threads.
+          </p>
+
+          <div class="cta-row">
+            <!-- Replace these with your real links -->
+            <a class="btn primary" href="#download">Get the tool</a>
+            <a class="btn ghost" href="#how">See how it works</a>
+          </div>
+
+          <div class="meta">
+            <div class="meta-item">
+              <div class="meta-k">Table view</div>
+              <div class="meta-v">scan everything at once</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-k">CRUD</div>
+              <div class="meta-v">add / edit / delete in-app</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-k">Local JSON</div>
+              <div class="meta-v">portable, transparent storage</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media" aria-label="Preview">
+          <!-- Option A: swap this for a screenshot image -->
+          <div class="shot-ph"> 
+          <img src="Capture.JPG" alt="Open Register table preview" /> 
+          </div>
+          <!-- Option B: leave as a stylised placeholder -->
+          <p class="caption">A register view — not a task system.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2>What it’s for</h2>
+        <p class="sub">
+          A place to keep non-core work visible without forcing it into your main tooling.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Scan everything quickly</h3>
+            <p>Table layout so you can see the whole register at once. No digging through cards.</p>
+          </article>
+
+          <article class="card">
+            <h3>Just enough structure</h3>
+            <p>Status + SDLC stage gives you clarity without turning it into a complex workflow.</p>
+          </article>
+
+          <article class="card">
+            <h3>Local-first by design</h3>
+            <p>No accounts, no logins, no syncing — your data stays in a simple JSON file.</p>
+          </article>
+
+          <article class="card">
+            <h3>One-click open</h3>
+            <p>Store a project “Home” link (URL or file path) so you can jump straight in.</p>
+          </article>
+
+          <article class="card">
+            <h3>Editable, not precious</h3>
+            <p>Add, edit, delete entries from the UI — and the register updates instantly.</p>
+          </article>
+
+          <article class="card">
+            <h3>Small tool energy</h3>
+            <p>Built to stay lightweight and focused — a register, not a productivity platform.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="how">
+      <div class="container two-col">
+        <div>
+          <h2>How it works</h2>
+          <p class="sub">
+            Open Register runs locally using a tiny Node launcher.
+            The dashboard reads and writes to <code>open-register.json</code>.
+          </p>
+
+          <ol class="steps">
+            <li><strong>Launch</strong> with <code>start.bat</code> (no terminal habit required).</li>
+            <li><strong>Add projects</strong> using the “Add” button.</li>
+            <li><strong>Sort</strong> by Name (default), Stage, or Status.</li>
+            <li><strong>Open</strong> a project home link when you’re ready to jump in.</li>
+          </ol>
+
+          <div class="callout">
+            <strong>Intent:</strong> keep “open category” work visible and searchable — without mixing it into studio systems.
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Suggested fields</h3>
+          <ul class="bullets">
+            <li><code>Title</code> — the name you’ll scan for</li>
+            <li><code>Summary</code> — one line description</li>
+            <li><code>Status</code> — active / paused / archived</li>
+            <li><code>Stage</code> — analysis → complete</li>
+            <li><code>Home</code> — repo/folder/url jump point</li>
+            <li><code>Notes</code> — the why, constraints, reminders</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="download">
+      <div class="container download">
+        <div>
+          <h2>Get Open Register</h2>
+          <p class="sub">
+            Share this page anywhere. When you’re ready, link the buttons below to GitHub,
+            a ZIP download, or a Teknabu project page.
+          </p>
+
+          <div class="cta-row">
+            <!-- Replace hrefs with real URLs -->
+            <a class="btn primary" href="#" aria-label="Download Open Register">Download</a>
+            <a class="btn ghost" href="#" aria-label="View source on GitHub">View Source</a>
+          </div>
+
+          <p class="fine">
+            Built as a small, local-first utility. Ideal for “open category” projects that shouldn’t clog up your main workflow.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3>Quick setup</h3>
+          <pre class="pre"><code>1) Install Node.js
+2) Double-click start.bat
+3) Add projects in the UI
+4) open-register.json stays portable</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">Open Register — a small tool from Teknabu.</p>
+      <div class="footer-links">
+        <!-- Replace as needed -->
+        <a href="https://www.teknabu.com/">Teknabu</a>
+        <a href="https://sammyjohnrawlinson.teknabu.com/blog/">Blog</a>
+        <a href="https://x.com/nabu_tech">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

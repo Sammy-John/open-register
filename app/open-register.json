@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "updated": "2026-01-06",
+  "projects": [
+    {
+      "id": "eye-candy-cinema",
+      "title": "Eye Candy Cinema",
+      "summary": "Very First Web Dev Project",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\1_Study\\1.0_EyeCandyCinema",
+      "notes": ""
+    },
+    {
+      "id": "old-course-assignments",
+      "title": "Old Course Assignments",
+      "summary": "My Assignments from study",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\1_Study\\1_Old-Assignments",
+      "notes": ""
+    },
+    {
+      "id": "cv-re-design",
+      "title": "CV Re-Design",
+      "summary": "Design for new CV Page.",
+      "status": "paused",
+      "stage": "design",
+      "home": "D:\\2_Personal\\CV-Design-Concept",
+      "notes": ""
+    },
+    {
+      "id": "dev-journal",
+      "title": "Dev Journal",
+      "summary": "Github hosted Course + Topic Notes.",
+      "status": "active",
+      "stage": "analysis",
+      "home": "D:\\2_Personal\\dev_journal",
+      "notes": "https://sammy-john.github.io/dev_journal/"
+    },
+    {
+      "id": "customer-feedback-app",
+      "title": "Customer Feedback App",
+      "summary": "C# App",
+      "status": "active",
+      "stage": "implementation",
+      "home": "D:\\2_Personal\\Projects\\customer_feedback_app",
+      "notes": ""
+    },
+    {
+      "id": "task-management-app",
+      "title": "Task Management App",
+      "summary": "MERN App",
+      "status": "paused",
+      "stage": "implementation",
+      "home": "D:\\2_Personal\\Projects\\Task_Management_App",
+      "notes": ""
+    },
+    {
+      "id": "time-blocking-app",
+      "title": "Time Blocking App",
+      "summary": "Time Blocking and Pomodoro Timer App  time blocking and Pomodoro intervals to encourage focused work using Electron and React.",
+      "status": "paused",
+      "stage": "implementation",
+      "home": "D:\\2_Personal\\Projects\\Time_Blocking_App",
+      "notes": ""
+    },
+    {
+      "id": "windows-automation-toolkit",
+      "title": "Windows Automation Toolkit",
+      "summary": "C# App",
+      "status": "paused",
+      "stage": "planning",
+      "home": "D:\\2_Personal\\Projects\\windows\\windows_automation_toolkit",
+      "notes": ""
+    },
+    {
+      "id": "sammy-john",
+      "title": "Sammy-John",
+      "summary": "Github Profile",
+      "status": "active",
+      "stage": "complete",
+      "home": "D:\\2_Personal\\Sammy-John",
+      "notes": ""
+    },
+    {
+      "id": "job-tracker",
+      "title": "Job Tracker",
+      "summary": "Basic Job Tracker dashboard",
+      "status": "active",
+      "stage": "complete",
+      "home": "D:\\2_Personal\\job_applications",
+      "notes": ""
+    },
+    {
+      "id": "daily-checklist-dasboard",
+      "title": "Daily Checklist Dasboard",
+      "summary": "To-do Personalised Dashboard",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\7_Tools\\0_InternalTools\\Daily-Checklist-Dashboard",
+      "notes": "This has been archived. \nIt is a reference for future tools\nProof of iterative thinking\nA building block for Solva / internal dashboards later"
+    },
+    {
+      "id": "original-teknabu-landing-page",
+      "title": "Original Teknabu Landing Page",
+      "summary": "Original old Design.",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\2_Personal\\teknabu_landing_page",
+      "notes": ""
+    },
+    {
+      "id": "personal-site",
+      "title": "Personal Site",
+      "summary": "Current personal Landing Page, Blog + Portfolio",
+      "status": "active",
+      "stage": "complete",
+      "home": "D:\\2_Personal\\personal_landing_page",
+      "notes": ""
+    },
+    {
+      "id": "feasability-template",
+      "title": "Feasability Template",
+      "summary": "Checklist Template for Feasability - SDLC Analysis",
+      "status": "paused",
+      "stage": "analysis",
+      "home": "D:\\7_Tools\\1_Analysis\\Feasability_Design",
+      "notes": ""
+    },
+    {
+      "id": "freelance-finance-tracker",
+      "title": "Freelance Finance Tracker",
+      "summary": "Design for a Freelance Finance Tracker",
+      "status": "paused",
+      "stage": "design",
+      "home": "D:\\7_Tools\\1_Finance\\Financial_Tracker_Design",
+      "notes": ""
+    },
+    {
+      "id": "the-botanic-original-assignment",
+      "title": "The Botanic - Original Assignment",
+      "summary": "Early Responsive Web Design Assignment",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\1_Study\\The Botanic",
+      "notes": ""
+    },
+    {
+      "id": "django-project-manager-app",
+      "title": "Django Project Manager App",
+      "summary": "Django Project Manager App.",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\1_Study\\django_pma",
+      "notes": ""
+    },
+    {
+      "id": "original-teknabu-blog",
+      "title": "Original Teknabu Blog",
+      "summary": "Original Blog Design. Not Working - posts",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\2_Personal\\blog",
+      "notes": ""
+    },
+    {
+      "id": "original-healthcare-iot-app",
+      "title": "Original - Healthcare IoT App",
+      "summary": "Original Assignment Design - Healthcare IoT App",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\2_Personal\\2_Projects\\healthcare_IoT_Landing_Page",
+      "notes": ""
+    },
+    {
+      "id": "original-nabutech-portfolio",
+      "title": "Original Nabutech Portfolio",
+      "summary": "Original Portfolio Design",
+      "status": "archived",
+      "stage": "complete",
+      "home": "D:\\2_Personal\\LandingPage",
+      "notes": ""
+    }
+  ]
+}
